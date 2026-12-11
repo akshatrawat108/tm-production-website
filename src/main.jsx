@@ -181,7 +181,15 @@ function App() {
             </div>
           </div>
         </div>
-        <div className="footer-wordmark" aria-label="TM Production">TM<span> PRODUCTION</span></div>
+        <div className="footer-brand-lockup">
+          <div className="footer-wordmark" role="img" aria-label="TM Production">
+            <div className="footer-wordmark-spinner" aria-hidden="true">
+              <div className="footer-wordmark-face footer-wordmark-front"><img src="/tm-logo.webp" alt="" /></div>
+              <div className="footer-wordmark-face footer-wordmark-back"><img src="/tm-logo.webp" alt="" /></div>
+            </div>
+          </div>
+          <p className="footer-tagline"><span>Make Your</span><em>Story Move</em></p>
+        </div>
         <div className="footer-bottom section-pad">
           <Logo onNavigate={navigate}/>
           <span>© 2022–2026 TM Production. All Rights Reserved.</span>
