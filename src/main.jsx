@@ -129,7 +129,7 @@ function App() {
     <div id="top">
       <header className={`nav ${isHome ? 'home-nav' : ''} ${isScrolled ? 'scrolled' : ''} ${menu ? 'menu-open' : ''} ${navHidden ? 'nav-hidden' : ''}`}>
         <Logo onNavigate={navigate} />
-        <nav className={menu ? 'open' : ''}>
+        <nav id="primary-navigation" aria-label="Primary navigation" className={menu ? 'open' : ''}>
           <button onClick={() => navigate('/services')}>Services</button>
           <button onClick={() => navigate('/work')}>Work</button>
           <button onClick={() => navigate('/about')}>About</button>
@@ -137,7 +137,13 @@ function App() {
         </nav>
         <div className="nav-actions">
           <a className="nav-cta" href="mailto:team@tmproduction.in">HIRE US</a>
-          <button className="menu-btn" onClick={() => setMenu(!menu)} aria-label="Toggle navigation">
+          <button
+            className="menu-btn"
+            onClick={() => setMenu(!menu)}
+            aria-label={menu ? 'Close navigation' : 'Open navigation'}
+            aria-expanded={menu}
+            aria-controls="primary-navigation"
+          >
             {menu ? <X /> : <Menu />}
           </button>
         </div>
