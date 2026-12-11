@@ -1,0 +1,33 @@
+.draggable-marquee-container {
+  position: relative;
+  width: calc(100% + 14.6vw);
+  margin-left: -7.3vw;
+  overflow: hidden;
+  padding: 40px 0;
+  cursor: grab;
+  touch-action: pan-y;
+  mask-image: linear-gradient(to right, transparent, black 15%, black 85%, transparent);
+  -webkit-mask-image: linear-gradient(to right, transparent, black 15%, black 85%, transparent);
+}
+
+.draggable-marquee-container.dragging {
+  cursor: grabbing;
+}
+
+.draggable-marquee-track {
+  display: flex;
+  width: max-content;
+  align-items: stretch;
+  gap: 24px;
+  will-change: transform;
+}
+
+@media (max-width: 800px) {
+  .draggable-marquee-container {
+    width: calc(100% + 12vw);
+    margin-left: -6vw;
+    padding: 30px 0;
+    mask-image: linear-gradient(to right, transparent, black 5%, black 95%, transparent);
+    -webkit-mask-image: linear-gradient(to right, transparent, black 5%, black 95%, transparent);
+  }
+}
