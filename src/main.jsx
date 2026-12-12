@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { createRoot } from 'react-dom/client';
+import { Analytics } from '@vercel/analytics/react';
 import { Play, Menu, X } from 'lucide-react';
 import { FaInstagram, FaLinkedinIn, FaYoutube } from 'react-icons/fa';
 import './styles.css';
@@ -212,6 +213,7 @@ function App() {
           </div>
         </div>
       )}
+      <Analytics />
     </div>
   );
 }
