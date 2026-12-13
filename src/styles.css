@@ -572,7 +572,17 @@ main{animation:page-enter .7s cubic-bezier(.22,1,.36,1) both;transform-origin:50
 
 @media (max-width: 800px) {
   .hero-with-video .hero-video-background {
-    top: -76px;
+    inset: 0;
+  }
+
+  .hero-background-video {
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    transform: none;
   }
 }
 
@@ -943,7 +953,7 @@ main{animation:page-enter .7s cubic-bezier(.22,1,.36,1) both;transform-origin:50
 
   .hero h1 {
     max-width: 100%;
-    font-size: clamp(48px, 15vw, 66px);
+    font-size: clamp(38px, 12.4vw, 54px);
     line-height: .9;
     overflow-wrap: normal;
   }
@@ -954,6 +964,10 @@ main{animation:page-enter .7s cubic-bezier(.22,1,.36,1) both;transform-origin:50
     min-width: 0;
     height: auto;
     white-space: normal;
+  }
+
+  .typing-phrase {
+    white-space: nowrap;
   }
 
   .hero-actions {
